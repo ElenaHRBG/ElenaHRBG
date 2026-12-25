@@ -5,7 +5,7 @@
 I build People functions from zero for technology companies and automate HR work with AI: hiring, onboarding, reporting, candidate communication.
 
 ## What I did before
-- **Russian B2B SaaS developer of construction cost estimation software, competitor to Procore:** built HR and hiring from zero, team growth from 15 to 300 people; hired a CTO, a head of marketing and regional sales reps.
+- **B2B SaaS developer of construction cost estimation software, competitor to Procore:** built HR and hiring from zero, team growth from 15 to 300 people; hired a CTO, a head of marketing and regional sales reps.
 - **B2B SaaS for corporate banking (fintech), competing with Temenos:** built hiring from zero, team growth from 350 to 500 people, 130+ hires per year, time to hire down 20%.
 - **HR-tech startup, competing with Wellfound:** sourced and selected technical specialists (including DevOps) across EMEA, worked with candidate data in line with GDPR.
 - **12+ years** in HR and Talent Acquisition across IT, fintech and SaaS.
