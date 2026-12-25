@@ -10,7 +10,7 @@ Built HR and hiring from zero in two B2B software companies: 15 → 300 and 350 
 - **HR-tech startup (competing with Wellfound):** sourced and selected technical specialists, including DevOps, across EMEA, with candidate data handled in line with GDPR.
 
 ## AI in my own work
-- **[job-bot-hub](https://github.com/ElenaHRBG/job-bot-hub):** I use it for my own job search. It brings the vacancies I need from 200+ Telegram channels into one place, one card per vacancy. It never writes to recruiters for me.
+- **[job-bot-hub](https://github.com/ElenaHRBG/job-bot-hub):** I use it for my own job search. It brings the vacancies I need from 200+ Telegram channels into one place, one card per vacancy, twice a day. It filters by work format, salary and keywords and removes duplicates. It never writes to recruiters for me.
 - **[telegram-candidate-crm](https://github.com/ElenaHRBG/telegram-candidate-crm):** a mini-CRM for recruiters. It collects candidate messages and files from Telegram into one Google Sheet, one person per row, with statuses. Resumes and any other files (PDF, Word, images, voice messages, up to 20 MB each) become links in the row. Read-only.
 - **[vacancy-scout-cloud](https://github.com/ElenaHRBG/vacancy-scout-cloud):** a prompt template for a daily cloud task that scans public job pages and scores each vacancy 1-5.
 
