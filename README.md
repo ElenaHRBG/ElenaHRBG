@@ -17,6 +17,7 @@ Small, working tools for HR and recruiting. Each one has a README with setup ste
 |---|---|
 | [tg-sheet](https://github.com/ElenaKtp/tg-sheet) | Collects Telegram messages from candidates into one Google Sheet: one person = one row, vacancy detected by keywords, resumes copied to a private channel. Read-only, never replies. |
 | [vacancy-collector](https://github.com/ElenaKtp/vacancy-collector) | A prompt template for a daily cloud task that scans public job pages, checks format and geography, scores each vacancy 1-5 and writes a report. |
+| [job-bot-telegram](https://github.com/ElenaKtp/job-bot-telegram) | A Telegram bot that watches job channels and sends one card per vacancy: filters by role keywords, drops resumes and non-vacancy posts, detects format, salary and contact. Never writes to recruiters on your behalf. |
 
 ## Also
 - Independent HR and AI consulting since 2022: relocation advice for IT specialists moving to Bulgaria, EU Blue Card guide, Bulgarian IT salary dataset.
