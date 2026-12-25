@@ -2,7 +2,13 @@
 
 **Head of People + HR AI** | remote from Bulgaria | permanent or B2B
 
-**For technology companies with 20-300 people that need their first People function: hiring, onboarding, HR processes, and AI where it saves real time.**
+I work with:
+- **Tech startups and companies of 15-500 people without a People function:** the first People hire, hiring from zero, onboarding, HR processes, org structure.
+- **Teams that hire engineers and need a system:** ATS setup, funnel and SLA with hiring managers, structured interviews and scorecards, offer process.
+- **Companies hiring across borders:** contractor vs employee models, visa and work authorization, EOR and contractor-of-record arrangements, relocation to Bulgaria, EU Blue Card.
+- **HR teams and founders who want AI in the routine:** working examples built with Telegram, Google Sheets and Claude.
+
+**Open to:** People leadership (Head of People, First HR Hire, HR Business Partner), Talent Acquisition (Head of TA, Recruitment Lead, Technical Recruiter), projects and consulting (HR AI, HR processes, relocation of specialists).
 
 ## What I built before
 - **Construction software (B2B SaaS, competitor to Procore):** HR and hiring from zero, 15 → 300 people. Hired the CTO, the head of marketing and the regional sales reps.
@@ -16,12 +22,8 @@
 
 Each repository has a README with setup steps.
 
-## Relocation to Bulgaria
-Independent consulting since 2022: advised 30+ IT professionals on moving to Bulgaria, wrote a step-by-step EU Blue Card guide and collected a Bulgarian IT salary dataset for benchmarking.
-
-## People Ops and global mobility
-- **People Ops:** onboarding checklist, HR reporting for company owners, employee surveys, org structure and staffing table, internal HR portal, hiring request and job offer forms with an approval process.
-- **Global mobility:** relocation of IT specialists to Bulgaria, EU Blue Card guide, contractor vs employee models, visa and work authorization, EOR and contractor-of-record arrangements, total cost of an employee across jurisdictions.
+## People Ops and relocation
+Onboarding checklist, HR reporting for company owners, employee surveys, org structure and staffing table, hiring request and job offer forms with an approval process. Independent consulting since 2022: advised 30+ IT professionals on moving to Bulgaria, wrote a step-by-step EU Blue Card guide and collected a Bulgarian IT salary dataset.
 
 ## Write to me about
 Your first People hire, a hiring process that needs a system, relocating a specialist to Bulgaria or hiring across borders, or where AI can take routine HR work off your team.
