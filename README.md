@@ -19,8 +19,12 @@ Each repository has a README with setup steps.
 ## Relocation to Bulgaria
 Independent consulting since 2022: advised 30+ IT professionals on moving to Bulgaria, wrote a step-by-step EU Blue Card guide and collected a Bulgarian IT salary dataset for benchmarking.
 
+## People Ops and global mobility
+- **People Ops:** onboarding checklist, HR reporting for company owners, employee surveys, org structure and staffing table, internal HR portal, hiring request and job offer forms with an approval process.
+- **Global mobility:** relocation of IT specialists to Bulgaria, EU Blue Card guide, contractor vs employee models, visa and work authorization, EOR and contractor-of-record arrangements, total cost of an employee across jurisdictions.
+
 ## Write to me about
-Your first People hire, a hiring process that needs a system, or where AI can take routine HR work off your team.
+Your first People hire, a hiring process that needs a system, relocating a specialist to Bulgaria or hiring across borders, or where AI can take routine HR work off your team.
 
 Telegram: [@ElenaHRBG](https://t.me/ElenaHRBG)  
 LinkedIn: [linkedin.com/in/elenabg](https://linkedin.com/in/elenabg)  
