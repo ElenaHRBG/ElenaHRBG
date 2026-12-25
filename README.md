@@ -22,7 +22,7 @@ I work with:
 
 ## AI in my own work
 - **[job-bot-hub](https://github.com/ElenaHRBG/job-bot-hub):** I use it for my own job search. It brings the vacancies I need from 200+ Telegram channels into one place, one card per vacancy. It never writes to recruiters for me.
-- **[telegram-candidate-crm](https://github.com/ElenaHRBG/telegram-candidate-crm):** a mini-CRM for recruiters. It collects candidate messages and resumes from Telegram into one Google Sheet, one person per row, with statuses and links to the files. Read-only.
+- **[telegram-candidate-crm](https://github.com/ElenaHRBG/telegram-candidate-crm):** a mini-CRM for recruiters. It collects candidate messages and files from Telegram into one Google Sheet, one person per row, with statuses. Resumes and any other files (PDF, Word, images, voice messages, up to 20 MB each) become links in the row. Read-only.
 - **[vacancy-scout-cloud](https://github.com/ElenaHRBG/vacancy-scout-cloud):** a prompt template for a daily cloud task that scans public job pages and scores each vacancy 1-5.
 
 Each repository has a README with setup steps.
