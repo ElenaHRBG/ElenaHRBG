@@ -2,18 +2,7 @@
 
 **Head of People + HR AI** | remote from Bulgaria | permanent or B2B
 
-I work with:
-- **Tech startups and companies of 15-500 people that are building their People function:** the first People hire, recruiting, onboarding, HR processes, org structure.
-- **Teams that need a hiring process that works:** ATS setup, funnel and SLA with hiring managers, structured interviews and scorecards, offer process.
-- **Companies hiring across borders:** contractor vs employee models, visa and work authorization, EOR and contractor-of-record arrangements, relocation to Bulgaria, EU Blue Card.
-- **HR teams and founders who want AI in the routine:** working examples built with Telegram, Google Sheets and Claude.
-
-**Open to:**
-- **People leadership:** Head of People, First HR Hire, HR Business Partner.
-- **HR Tech and AI:** HR Automation, HR Technology and ATS implementation, AI in HR processes.
-- **People Operations:** People Operations Manager, HR processes and onboarding.
-- **Talent Acquisition:** Head of TA, Recruitment Lead, Technical Recruiter.
-- **Projects and consulting:** HR processes, relocation of specialists, Bulgarian IT salary benchmarks.
+Built HR and hiring from zero in two B2B software companies: 15 → 300 and 350 → 500 people, 130+ hires per year, time to hire down 20%.
 
 ## What I built before
 - **Construction software (B2B SaaS, competitor to Procore):** HR and hiring from zero, 15 → 300 people. Hired the CTO, the head of marketing and the regional sales reps.
@@ -27,11 +16,27 @@ I work with:
 
 Each repository has a README with setup steps.
 
+## I work with
+- **Tech startups and companies of 15-500 people that are building their People function:** the first People hire, recruiting, onboarding, HR processes, org structure.
+- **Teams that need a hiring process that works:** ATS setup, funnel and SLA with hiring managers, structured interviews and scorecards, offer process.
+- **Companies hiring across borders:** contractor vs employee models, visa and work authorization, EOR and contractor-of-record arrangements, relocation to Bulgaria, EU Blue Card.
+- **HR teams and founders who want AI in the routine:** working examples built with Telegram, Google Sheets and Claude.
+
+## Open to
+- **People leadership:** Head of People, First HR Hire, HR Business Partner.
+- **HR Tech and AI:** HR Automation, HR Technology and ATS implementation, AI in HR processes.
+- **Talent Acquisition:** Head of TA, Recruitment Lead, Technical Recruiter.
+
 ## People Ops and relocation
 Onboarding checklist, HR reporting for company owners, employee surveys, org structure and staffing table, hiring request and job offer forms with an approval process. Independent consulting since 2022: advised 30+ IT professionals on moving to Bulgaria, wrote a step-by-step EU Blue Card guide and collected a Bulgarian IT salary dataset.
 
 ## Write to me about
-Your first People hire, a hiring process that needs a system, relocating a specialist to Bulgaria or hiring across borders, or where AI can take routine HR work off your team.
+- Your first People hire.
+- A hiring process that needs a system.
+- People Operations: onboarding, HR reporting, forms and approval processes.
+- Relocating a specialist to Bulgaria or hiring across borders.
+- Projects and consulting, including Bulgarian IT salary benchmarks.
+- Where AI can take routine HR work off your team.
 
 Telegram: [@ElenaHRBG](https://t.me/ElenaHRBG)  
 LinkedIn: [linkedin.com/in/elenabg](https://linkedin.com/in/elenabg)  
