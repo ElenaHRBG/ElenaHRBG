@@ -3,7 +3,7 @@
 **Head of People + HR AI** | remote from Bulgaria | permanent or B2B
 
 I work with:
-- **Tech startups and companies of 15-500 people without a People function:** the first People hire, hiring from zero, onboarding, HR processes, org structure.
+- **Tech startups and companies of 15-500 people that are building their People function:** the first People hire, recruiting, onboarding, HR processes, org structure.
 - **Teams that hire engineers and need a system:** ATS setup, funnel and SLA with hiring managers, structured interviews and scorecards, offer process.
 - **Companies hiring across borders:** contractor vs employee models, visa and work authorization, EOR and contractor-of-record arrangements, relocation to Bulgaria, EU Blue Card.
 - **HR teams and founders who want AI in the routine:** working examples built with Telegram, Google Sheets and Claude.
